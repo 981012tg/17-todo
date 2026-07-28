@@ -5,6 +5,7 @@ from schemas import UserCreate, UserLogin, UserUpdate, MemoUpdate
 from sqlalchemy.orm import Session
 from models import User, Memo
 from dependencies import get_password_hash, get_db, verify_password
+from main import app
 
 
 templates = Jinja2Templates(directory="templates")
